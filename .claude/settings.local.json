@@ -1,7 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ls -la \"d:/Multipli-Energy/multiplienergy.github.io/\"*.html \"d:/Multipli-Energy/multiplienergy.github.io/styles.css\" \"d:/Multipli-Energy/multiplienergy.github.io/js/animations.js\")"
+      "Bash(ls -la \"d:/Multipli-Energy/multiplienergy.github.io/\"*.html \"d:/Multipli-Energy/multiplienergy.github.io/styles.css\" \"d:/Multipli-Energy/multiplienergy.github.io/js/animations.js\")",
+      "WebFetch(domain:www.britishgas.co.uk)",
+      "WebFetch(domain:www.tem.energy)",
+      "WebFetch(domain:octopus.energy)"
     ]
   }
 }

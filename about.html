@@ -14,16 +14,24 @@
     <ul class="nav-links">
       <li><a href="./index.html">Home</a></li>
       <li><a href="./about.html" class="active">About Us</a></li>
+      <li><a href="./products.html">Products</a></li>
       <li><a href="./vision.html">Vision</a></li>
       <li><a href="./partnership.html">Partnership</a></li>
       <li><a href="./contact.html">Contact Us</a></li>
     </ul>
-    <button class="nav-hamburger" aria-label="Menu"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="width:24px;height:24px"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <div class="nav-right">
+      <a href="./quote.html" class="nav-cta">Get a Quote</a>
+      <button class="nav-hamburger" aria-label="Menu" aria-expanded="false">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="width:24px;height:24px">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
   </nav>
 
   <section class="page-hero" style="padding-top: calc(72px + 4rem)">
     <p class="label section-label" style="justify-content:center" data-reveal>Our Company</p>
-    <h1 class="display-lg" data-reveal data-reveal-delay="1">About Multipli Energy</h1>
+    <h1 class="display-lg" data-reveal data-reveal-delay="1">About <span class="gradient-text">Multipli Energy</span></h1>
     <p style="color:var(--text-dim);max-width:600px;margin:1rem auto 0" data-reveal data-reveal-delay="2">Revolutionizing Energy with Transparency, Speed &amp; Support</p>
   </section>
 
@@ -34,23 +42,23 @@
     </div>
   </div>
 
-  <section class="section">
+  <section class="section bg-warm section-divided">
     <div style="text-align:center;margin-bottom:3rem" data-reveal>
       <p class="label section-label" style="justify-content:center">What Sets Us Apart</p>
       <h2 class="display-md">Built Different,<br>By Design.</h2>
     </div>
     <div class="feature-cards">
-      <div class="feature-card" data-reveal data-reveal-delay="1"><img src="./images/sla.png" alt="SLA Guarantee"></div>
-      <div class="feature-card" data-reveal data-reveal-delay="2"><img src="./images/support.png" alt="Dedicated Support"></div>
-      <div class="feature-card" data-reveal data-reveal-delay="3"><img src="./images/no_hidden_charges.png" alt="No Hidden Charges"></div>
+      <div class="feature-card tilt-card" data-reveal data-reveal-delay="1"><img src="./images/sla.png" alt="SLA Guarantee"></div>
+      <div class="feature-card tilt-card" data-reveal data-reveal-delay="2"><img src="./images/support.png" alt="Dedicated Support"></div>
+      <div class="feature-card tilt-card" data-reveal data-reveal-delay="3"><img src="./images/no_hidden_charges.png" alt="No Hidden Charges"></div>
     </div>
     <div class="feature-cards-2">
-      <div class="feature-card" data-reveal data-reveal-delay="1"><img src="./images/behind_the_secene.png" alt="Behind the Scenes"></div>
-      <div class="feature-card" data-reveal data-reveal-delay="2"><img src="./images/accuracy.png" alt="Billing Accuracy"></div>
+      <div class="feature-card tilt-card" data-reveal data-reveal-delay="1"><img src="./images/behind_the_secene.png" alt="Behind the Scenes"></div>
+      <div class="feature-card tilt-card" data-reveal data-reveal-delay="2"><img src="./images/accuracy.png" alt="Billing Accuracy"></div>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0">
+  <section class="section bg-warmer section-divided" style="padding-top:0">
     <div style="text-align:center;margin-bottom:4rem" data-reveal>
       <h2 class="display-md" style="margin-bottom:0.5rem">Simple. Clean. Honest.</h2>
       <p style="color:var(--text-dim);font-size:1.1rem">Energy the way it should've always been.</p>
@@ -92,6 +100,64 @@
     </div>
   </section>
 
+  <!-- CORE VALUES -->
+  <section class="section bg-warm section-divided">
+    <div style="text-align:center;margin-bottom:0" data-reveal>
+      <p class="label section-label" style="justify-content:center">Our Principles</p>
+      <h2 class="display-md" data-reveal data-reveal-delay="1">Built on <span class="gradient-text">Five Pillars.</span></h2>
+      <p style="color:var(--text-dim);max-width:550px;margin:1rem auto 0;line-height:1.8" data-reveal data-reveal-delay="2">Everything we do traces back to these core values. Not words on a wall — they're the reason we built Multipli Energy in the first place.</p>
+    </div>
+
+    <div class="values-grid" style="margin-top:3rem">
+      <div class="value-card spotlight-card tilt-card" data-reveal data-reveal-delay="1">
+        <div class="value-card-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <div class="value-card-title">Transparency</div>
+        <div class="value-card-body">No hidden fees. No surprise charges. Every line of your bill explained, always. Share what we know, as we go.</div>
+      </div>
+
+      <div class="value-card spotlight-card tilt-card" data-reveal data-reveal-delay="2">
+        <div class="value-card-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+        </div>
+        <div class="value-card-title">Accuracy</div>
+        <div class="value-card-body">Contractually-guaranteed billing. Our AI monitors every reading so you're never overcharged or stuck disputing errors.</div>
+      </div>
+
+      <div class="value-card spotlight-card tilt-card" data-reveal data-reveal-delay="3">
+        <div class="value-card-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0012 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52l2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 01-2.031.352 5.988 5.988 0 01-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.97zm-16.5 0c-.99.143-1.99.317-3 .52m3-.52L5.13 15.696c-.122.499.106 1.028.589 1.202a5.989 5.989 0 002.031.352 5.989 5.989 0 002.031-.352c.483-.174.711-.703.59-1.202L5.25 4.97z"/></svg>
+        </div>
+        <div class="value-card-title">Fairness</div>
+        <div class="value-card-body">Competitive pricing with no compromise on service. When something's wrong, we fix it. No-one-size-fits-all contracts.</div>
+      </div>
+
+      <div class="value-card spotlight-card tilt-card" data-reveal data-reveal-delay="4">
+        <div class="value-card-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/></svg>
+        </div>
+        <div class="value-card-title">Accountability</div>
+        <div class="value-card-body">We explain every change. We keep every promise. Your MarginX takes ownership — not just responsibility.</div>
+      </div>
+
+      <div class="value-card spotlight-card tilt-card" data-reveal data-reveal-delay="5">
+        <div class="value-card-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/></svg>
+        </div>
+        <div class="value-card-title">People First</div>
+        <div class="value-card-body">Businesses are run by people. We care about what you're building, not just what you consume.</div>
+      </div>
+
+      <!-- 6th card: wider CTA card -->
+      <div class="value-card bg-gradient-cta" style="display:flex;flex-direction:column;justify-content:center;text-align:center;border-color:rgba(255,117,65,0.2)" data-reveal data-reveal-delay="6">
+        <p style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:0.05em;margin-bottom:0.75rem">Experience These Values First-Hand.</p>
+        <p style="color:var(--text-dim);font-size:0.875rem;line-height:1.7;margin-bottom:1.5rem">Get a quote and see the Multipli Energy difference within 24 hours.</p>
+        <a href="./quote.html" class="btn btn-accent" style="align-self:center">Get a Quote →</a>
+      </div>
+    </div>
+  </section>
+
   <section class="differentiator-section">
     <div class="differentiator-grid">
       <div class="differentiator-text">
@@ -118,6 +184,7 @@
     <nav><ul class="footer-nav">
       <li><a href="./index.html">Home</a></li>
       <li><a href="./about.html" class="active">About Us</a></li>
+      <li><a href="./products.html">Products</a></li>
       <li><a href="./vision.html">Vision</a></li>
       <li><a href="./partnership.html">Partnership</a></li>
       <li><a href="./contact.html">Contact Us</a></li>

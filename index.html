@@ -28,17 +28,19 @@
   <ul class="nav-links">
     <li><a href="./index.html" class="active">Home</a></li>
     <li><a href="./about.html">About Us</a></li>
+    <li><a href="./products.html">Products</a></li>
     <li><a href="./vision.html">Vision</a></li>
     <li><a href="./partnership.html">Partnership</a></li>
     <li><a href="./contact.html">Contact Us</a></li>
   </ul>
-  <button class="nav-hamburger" aria-label="Menu">
-    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-      <line x1="3" y1="6" x2="21" y2="6"/>
-      <line x1="3" y1="12" x2="21" y2="12"/>
-      <line x1="3" y1="18" x2="21" y2="18"/>
-    </svg>
-  </button>
+  <div class="nav-right">
+    <a href="./quote.html" class="nav-cta">Get a Quote</a>
+    <button class="nav-hamburger" aria-label="Menu" aria-expanded="false">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="width:24px;height:24px">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </div>
 </nav>
 
 <!-- HERO -->
@@ -52,7 +54,7 @@
       <span class="line"><span class="line-inner">Redefining Power.</span></span>
       <span class="line"><span class="line-inner">Simpler, Sharper,</span></span>
       <span class="line"><span class="line-inner">Smarter.</span></span>
-      <span class="line"><span class="line-inner">A Revolution.</span></span>
+      <span class="line"><span class="line-inner"><span class="gradient-text">A Revolution.</span></span></span>
     </h1>
     <p class="body-lg hero-sub">Get Ready for the Energy Revolution — We're Coming to Unleash the Future. Believe in Us.</p>
     <div class="hero-actions">
@@ -81,7 +83,7 @@
 </div>
 
 <!-- WHO WE ARE -->
-<section class="section" id="about">
+<section class="section bg-warm section-divided" id="about">
   <div class="who-grid">
     <div class="who-text">
       <p class="label section-label" data-reveal>Who We Are</p>
@@ -91,7 +93,7 @@
       <p class="highlight" data-reveal data-reveal-delay="4">We don't just supply energy — We make it work for you.</p>
       <a href="./about.html" class="btn btn-primary" data-reveal data-reveal-delay="5">Learn More</a>
     </div>
-    <div class="who-image" data-reveal="right">
+    <div class="who-image tilt-card" data-reveal="right">
       <img src="./images/img3.jpg" alt="Multipli Energy">
     </div>
   </div>
@@ -137,9 +139,60 @@
   </div>
 </div>
 
+<!-- HOW SWITCHING WORKS -->
+<section class="section switch-section bg-warmer section-divided">
+  <div style="text-align:center;max-width:700px;margin:0 auto">
+    <p class="label section-label" style="justify-content:center" data-reveal>Zero Disruption</p>
+    <h2 class="display-md" data-reveal data-reveal-delay="1">Switching is Easier<br><span class="gradient-text">Than You Think.</span></h2>
+    <p style="color:var(--text-dim);margin-top:1rem;line-height:1.8" data-reveal data-reveal-delay="2">No engineers. No downtime. No chasing your old supplier. We handle the entire switch — you just sit back.</p>
+  </div>
+
+  <div class="switch-steps">
+    <div class="switch-step" data-reveal data-reveal-delay="1">
+      <div class="switch-step-num">01</div>
+      <div class="switch-step-icon">
+        <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg>
+      </div>
+      <div class="switch-step-title">Get Your Quote</div>
+      <div class="switch-step-body">Fill in a quick form with your business details and usage. Takes under 3 minutes.</div>
+    </div>
+
+    <div class="switch-step" data-reveal data-reveal-delay="2">
+      <div class="switch-step-num">02</div>
+      <div class="switch-step-icon">
+        <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.745 3.745 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.745 3.745 0 013.296-1.043A3.745 3.745 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.745 3.745 0 013.296 1.043 3.745 3.745 0 011.043 3.296A3.745 3.745 0 0121 12z"/></svg>
+      </div>
+      <div class="switch-step-title">We Notify Your Supplier</div>
+      <div class="switch-step-body">We contact your current supplier on your behalf. You don't need to make a single call.</div>
+    </div>
+
+    <div class="switch-step" data-reveal data-reveal-delay="3">
+      <div class="switch-step-num">03</div>
+      <div class="switch-step-icon">
+        <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg>
+      </div>
+      <div class="switch-step-title">Seamless Switchover</div>
+      <div class="switch-step-body">Your supply transfers with zero downtime. No disruption to your business operations.</div>
+    </div>
+
+    <div class="switch-step" data-reveal data-reveal-delay="4">
+      <div class="switch-step-num">04</div>
+      <div class="switch-step-icon">
+        <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+      </div>
+      <div class="switch-step-title">Meet Your MarginX</div>
+      <div class="switch-step-body">Your dedicated Relationship Manager is assigned. They know your account inside out from day one.</div>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:3.5rem" data-reveal>
+    <a href="./quote.html" class="btn btn-accent">Start Your Switch →</a>
+  </div>
+</section>
+
 <!-- STATS -->
-<section class="section">
-  <div class="stats-grid" data-reveal>
+<section class="section bg-warmer section-divided">
+  <div class="stats-grid tilt-card spotlight-card" data-reveal>
     <div class="stat-item">
       <div class="stat-number" data-count="500" data-suffix="+">0</div>
       <div class="stat-label">Businesses Served</div>
@@ -160,7 +213,7 @@
 </section>
 
 <!-- DISRUPTION SIGNUP -->
-<section class="section">
+<section class="section bg-warm section-divided">
   <div class="disruption-box" data-reveal>
     <p class="label section-label" style="justify-content:center; margin-bottom:1rem">Coming Soon</p>
     <h2 class="display-md" style="margin-bottom:1rem">Market Disruption Loading...</h2>
@@ -186,7 +239,7 @@
 </section>
 
 <!-- FAQ -->
-<section class="section">
+<section class="section bg-warm section-divided">
   <div style="text-align:center;margin-bottom:3rem" data-reveal>
     <p class="label section-label" style="justify-content:center">FAQ</p>
     <h2 class="display-md">Frequently Asked<br><span style="color:var(--text-dim);font-family:'Outfit',sans-serif;font-size:clamp(1rem,2vw,1.3rem);font-weight:400;letter-spacing:normal">Questions</span></h2>
