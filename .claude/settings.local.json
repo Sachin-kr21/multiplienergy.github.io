@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"d:/Multipli-Energy/multiplienergy.github.io/\"*.html \"d:/Multipli-Energy/multiplienergy.github.io/styles.css\" \"d:/Multipli-Energy/multiplienergy.github.io/js/animations.js\")"
+    ]
+  }
+}
